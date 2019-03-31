@@ -1,11 +1,30 @@
 > Work in progress. This workflow is not fully tested.
 
-# Setup the Rasberry Pi
+# Setup the Rasberry Pi - part 1
 You will need an external screen for the steps 1 to 4.
 1. Install Raspbian Lite on a Rasberry Pi. This can be easily achieved using [NOOBS](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up).
-2. Allow remote ssh connections. This can be modified from :  
-`sudo raspi-config`
-3. Make sure that you are connected to the internet by pinging an external website such as :  
-`ping google.com`
-4. Note down the IP address. You can find it from :  
-`ifconfig`
+2. Allow remote ssh connections. This can be modified from :\
+```
+    sudo raspi-config
+```
+3. Make sure that you are connected to the internet by pinging an external website such as :\
+```
+    ping google.com
+```
+4. Note down the IP address. You can find it from :\
+```
+    ifconfig
+```
+
+# Setup the Raspberry Pi - part 2
+1. Connect to the Raspberry Pi from a computer using the IP address found before.\
+```
+    ssh pi@192.168.0.1
+```
+The default credentials are '_pi_' for the login and '_raspberry_' for the password.
+2. Make sure that everything is up to date :
+```
+    sudo apt-get update
+    sudo apt-get upgrade
+```
+ 
