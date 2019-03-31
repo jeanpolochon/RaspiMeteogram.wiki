@@ -28,11 +28,12 @@ The default credentials are '_pi_' for the login and '_raspberry_' for the passw
     sudo apt-get update
     sudo apt-get upgrade
 ```
-3. Install a few packages including an Apache web server, PHP and mySQL.
+3. Install a few packages including an Apache web server, PHP, mySQL and git.
 ```
     sudo apt-get install apache2 -y
     sudo apt-get install php -y
     sudo apt-get install mysql-server python-mysqldb -y        (php-mysql  ?)
+    sudo apt-get install git -y
 ```
 4. Restart Apache : 
 ```
