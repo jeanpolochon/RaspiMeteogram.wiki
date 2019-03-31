@@ -21,7 +21,7 @@ You will need an external screen for the steps 1 to 4.
 ```
     ssh pi@192.168.0.1
 ```
-The default credentials are '_pi_' for the login and '_raspberry_' for the password.   
+The default credentials are '_pi_' for the login and '_raspberry_' for the password.   You should update them. 
 
 2. Make sure that everything is up to date :
 ```
